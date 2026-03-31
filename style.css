@@ -1,0 +1,311 @@
+ *{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+
+}
+body{
+    width: 1401px;
+    margin: auto;
+}
+header{
+    background: url(photo_2026-02-24_14-45-10.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 802px;
+
+}
+nav{
+ padding-top: 57px;
+}
+.left{
+    padding-left: 79px;
+    width: 21px;
+    height: 48px;
+}
+
+.right {
+    font-size: 32px;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background: linear-gradient(
+        90deg,
+        #5a3d1a 0%,
+        #c9a55c 20%,
+        #f5d487 40%,
+        #fff2c2 50%,
+        #f5d487 60%,
+        #c9a55c 80%,
+        #5a3d1a 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav{
+    display: flex;
+    gap: 461px;
+}
+.div1{
+ display: flex;
+
+ align-items: center;
+justify-content: center;
+gap: 150px;
+}
+
+.ok{
+    font-size: 128px;
+    color: #5a3d1a;
+}
+.ok1{
+    font-size: 128px;
+    color: white;   
+}
+.right2{
+    animation-name: parfume;
+    rotate: calc(320deg);
+    animation-iteration-count: infinite;
+}
+.main1{
+    width: 100%;
+    height: 788px;
+    background: #000000;
+}
+h1{
+   font-size: 48px;
+   color: white;
+
+}
+.orta{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding-top: 107px;
+   
+}
+.right1{
+        font-size: 48px;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background: linear-gradient(
+        90deg,
+        #5a3d1a 0%,
+        #c9a55c 20%,
+        #f5d487 40%,
+        #fff2c2 50%,
+        #f5d487 60%,
+        #c9a55c 80%,
+        #5a3d1a 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.oldin1{
+    padding-top: 36px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.oldin{
+    color: white;
+    font-size: 16px;
+    line-height: 190%;
+}
+.main2{
+    width: 100%;
+    height: 788px;
+    background-color: #000000;
+}
+.ota{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+.main3{
+    width: 100%;
+    height: 788px;
+    background-color: #000000;
+}
+.rasim{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+}
+.main4{
+       width: 100%;
+    height: 941px;
+    background-color: #000000;
+}
+.boshidiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 200px;
+}
+.gf{
+    font-size: 48px;
+    color: white;
+}
+.fd{
+    padding-bottom: 200px;
+}
+.a{
+    color: #5a3d1a;
+    font-size: 208px;
+}
+.s{
+    font-size: 208px;
+    color: white;
+}
+.past{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 43px;
+}
+video{
+    width: 100%;
+    height: 788px;
+}
+.pastlar{
+    margin-top: -5px;
+    width: 100%;
+    height: 788px;
+    background-color: #000000;
+}
+h1{
+    text-align: center;
+    font-size: 48px;
+    padding-top: 81px;
+}
+.rightff{
+    font-size: 48px;
+        letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background: linear-gradient(
+        90deg,
+        #5a3d1a 0%,
+        #c9a55c 20%,
+        #f5d487 40%,
+        #fff2c2 50%,
+        #f5d487 60%,
+        #c9a55c 80%,
+        #5a3d1a 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.dis{
+    display: flex;
+    gap: 29px;
+}
+.left5{
+    font-size: 18px;
+    line-height: 190%;
+    color: white;
+    padding-left: 198px;
+    padding-top: 27px;
+}
+.pash2{
+    position: relative;
+    right: px;
+}
+.pasishnn{
+    position: relative;
+    left: 75px;
+    bottom: 3px;
+}
+.main5{
+    width: 100%;
+    height: 788px;
+    background-color: #C8A16E;
+}
+.ortaga{
+ width: 932px;
+ height: 524px;  
+padding-top: 132px;
+padding-left: 235px;
+
+ 
+}
+.main6{
+    width: 100%;
+    height: 788px;
+    background-color: #C8A16E;
+}
+.otam{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+.boxk{
+        width: 479px;
+    height: 700.61px;
+    border-radius: 50px;
+    background-color: whitesmoke;
+}
+.box{
+    width: 479px;
+    height: 479px;
+}
+.oke{
+    display: flex;
+    gap: 300px;
+}
+.main7{
+        width: 100%;
+    height: 100vh;
+    background: url(a42f53541692ecf30230482bb961a529289db953.jpg);
+        background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.okam{
+    font-size: 19px;
+    padding-top: 258px;
+    padding-left: 198px;
+    color: white;
+    line-height: 190%;
+}
+.foter{
+    width: 100%;
+    height: 788px;
+    background-color: #000000;
+}
+.kok{
+    
+    
+ 
+text-align: center;
+padding-top: 300px;
+
+}
+.pa{
+    color: white;
+}
+.ko{
+
+color: white;
+font-size: 48px;
+}
+
+
+
+
+
+
+
